@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "checks": [
+    "blur_adjoint",
+    "gradient_adjoint",
+    "direct_FFT_convolution",
+    "Huber_prox_optimality",
+    "dense_block_resolvent",
+    "quadrant_partition"
+  ]
+}

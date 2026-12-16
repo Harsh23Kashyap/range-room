@@ -1,0 +1,1 @@
+Local installed Pillow is12.3.0 and NumPy2.4.4. Initial requirements.txt mistakenly named Pillow12.1.1; corrected before publication and before outcome inspection. No dependency or input pixels changed, and the ongoing collector uses12.3.0. No rerun or scientific change.

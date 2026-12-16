@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "cases": 48,
+  "fits": 144,
+  "maximum_objective_difference": 2.2737367544323206e-13,
+  "maximum_metric_difference": 0.0,
+  "scope": "all final arrays, direct spatial objective, source crops, fixed coverage and metrics; not a convergence proof"
+}

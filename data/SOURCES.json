@@ -1,0 +1,21 @@
+{
+  "scikit_image_commit": "ee0a7a3ebd9ac8c2602f40e55bc015a3c8a81ae8",
+  "images": [
+    {
+      "name": "camera",
+      "author": "Lav Varshney",
+      "license": "CC0",
+      "url": "https://raw.githubusercontent.com/scikit-image/scikit-image/ee0a7a3ebd9ac8c2602f40e55bc015a3c8a81ae8/src/skimage/data/camera.png",
+      "sha256": "b0793d2adda0fa6ae899c03989482bff9a42d3d5690fc7e3648f2795d730c23a",
+      "license_source": "https://scikit-image.org/docs/0.26.x/api/skimage.data.html"
+    },
+    {
+      "name": "chelsea",
+      "author": "Stefan van der Walt",
+      "license": "CC0",
+      "url": "https://raw.githubusercontent.com/scikit-image/scikit-image/ee0a7a3ebd9ac8c2602f40e55bc015a3c8a81ae8/src/skimage/data/chelsea.png",
+      "sha256": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb",
+      "license_source": "https://scikit-image.org/docs/0.26.x/api/skimage.data.html"
+    }
+  ]
+}

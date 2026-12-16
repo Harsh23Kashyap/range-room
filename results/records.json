@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "camera-0-p00-s101",
+    "source": "camera",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 1.6776128819855855e-05,
+        "psnr": 47.753082476871,
+        "overshoot_fraction": 0.0,
+        "objective": 9.954173618189971,
+        "seconds": 1.509547375011607
+      },
+      "box": {
+        "mse": 1.672028962829682e-05,
+        "psnr": 47.7675620399738,
+        "overshoot_fraction": 0.0,
+        "objective": 9.936771185701202,
+        "seconds": 1.5185846660024254
+      },
+      "cp": {
+        "mse": 1.492423210055888e-05,
+        "psnr": 48.26108005462879,
+        "overshoot_fraction": 0.0,
+        "objective": 10.426346842223865,
+        "seconds": 1.225800625004922
+      },
+      "postclip": {
+        "mse": 1.6776128819855855e-05,
+        "psnr": 47.753082476871,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-0-p00-s202",
+    "source": "camera",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 1.6113662142769145e-05,
+        "psnr": 47.92805746504882,
+        "overshoot_fraction": 0.0,
+        "objective": 10.00431675893056,
+        "seconds": 1.4980030830047326
+      },
+      "box": {
+        "mse": 1.6153135848184386e-05,
+        "psnr": 47.917431544869785,
+        "overshoot_fraction": 0.0,
+        "objective": 9.986206949178422,
+        "seconds": 1.5022010409884388
+      },
+      "cp": {
+        "mse": 1.4643283416359597e-05,
+        "psnr": 48.34361531903001,
+        "overshoot_fraction": 0.0,
+        "objective": 10.414236716259147,
+        "seconds": 1.23358712499612
+      },
+      "postclip": {
+        "mse": 1.6113662142769145e-05,
+        "psnr": 47.92805746504882,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-0-p03-s101",
+    "source": "camera",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 1.5912352547589235e-05,
+        "psnr": 47.98265607725722,
+        "overshoot_fraction": 0.0,
+        "objective": 250.14981597475517,
+        "seconds": 1.496284167005797
+      },
+      "box": {
+        "mse": 1.585231583573543e-05,
+        "psnr": 47.999072835274355,
+        "overshoot_fraction": 0.0,
+        "objective": 250.13259653454696,
+        "seconds": 1.4933728750038426
+      },
+      "cp": {
+        "mse": 1.4005238527396643e-05,
+        "psnr": 48.53709490178507,
+        "overshoot_fraction": 0.0,
+        "objective": 250.63513536154792,
+        "seconds": 1.2249684999987949
+      },
+      "postclip": {
+        "mse": 1.5912352547589235e-05,
+        "psnr": 47.98265607725722,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-0-p03-s202",
+    "source": "camera",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 1.630265261242564e-05,
+        "psnr": 47.877417255830636,
+        "overshoot_fraction": 0.0,
+        "objective": 261.2454540392067,
+        "seconds": 1.4938580000016373
+      },
+      "box": {
+        "mse": 1.6366364828752822e-05,
+        "psnr": 47.86047772031472,
+        "overshoot_fraction": 0.0,
+        "objective": 261.22692358324844,
+        "seconds": 1.5002171660016757
+      },
+      "cp": {
+        "mse": 1.4405026921178955e-05,
+        "psnr": 48.41485925741185,
+        "overshoot_fraction": 0.0,
+        "objective": 261.64954788399433,
+        "seconds": 1.231751165993046
+      },
+      "postclip": {
+        "mse": 1.630265261242564e-05,
+        "psnr": 47.877417255830636,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-0-p10-s101",
+    "source": "camera",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 1.582614412123792e-05,
+        "psnr": 48.00624883675276,
+        "overshoot_fraction": 0.0,
+        "objective": 820.5859549721879,
+        "seconds": 1.4951527090015588
+      },
+      "box": {
+        "mse": 1.5745767925258745e-05,
+        "psnr": 48.02836153854387,
+        "overshoot_fraction": 0.0,
+        "objective": 820.5683492312277,
+        "seconds": 1.4935344160039676
+      },
+      "cp": {
+        "mse": 1.4679950008663343e-05,
+        "psnr": 48.33275423370808,
+        "overshoot_fraction": 0.0,
+        "objective": 821.060407096445,
+        "seconds": 1.2230547090002801
+      },
+      "postclip": {
+        "mse": 1.582614412123792e-05,
+        "psnr": 48.00624883675276,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-0-p10-s202",
+    "source": "camera",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 1.642986386673709e-05,
+        "psnr": 47.84366034992803,
+        "overshoot_fraction": 0.0,
+        "objective": 858.3835729950606,
+        "seconds": 1.4972576669970294
+      },
+      "box": {
+        "mse": 1.652773507900761e-05,
+        "psnr": 47.81786657020439,
+        "overshoot_fraction": 0.0,
+        "objective": 858.366327568199,
+        "seconds": 1.50501870799053
+      },
+      "cp": {
+        "mse": 1.4809498361096348e-05,
+        "psnr": 48.294596519917874,
+        "overshoot_fraction": 0.0,
+        "objective": 858.8433373050384,
+        "seconds": 1.225792500001262
+      },
+      "postclip": {
+        "mse": 1.642986386673709e-05,
+        "psnr": 47.84366034992803,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-1-p00-s101",
+    "source": "camera",
+    "corner": 1,
+    "crop": [
+      0,
+      384,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 2.200416546914307e-05,
+        "psnr": 46.5749509785854,
+        "overshoot_fraction": 0.0015869140625,
+        "objective": 8.127983459419264,
+        "seconds": 1.4960496249987045
+      },
+      "box": {
+        "mse": 2.074474395122461e-05,
+        "psnr": 46.83091921223367,
+        "overshoot_fraction": 0.0,
+        "objective": 8.13123442746,
+        "seconds": 1.497260333999293
+      },
+      "cp": {
+        "mse": 2.3539184199942374e-05,
+        "psnr": 46.28208592622693,
+        "overshoot_fraction": 0.00152587890625,
+        "objective": 8.293960685806024,
+        "seconds": 1.2278264170017792
+      },
+      "postclip": {
+        "mse": 2.1622193020037305e-05,
+        "psnr": 46.651002600496795,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-1-p00-s202",
+    "source": "camera",
+    "corner": 1,
+    "crop": [
+      0,
+      384,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 2.23047350206316e-05,
+        "psnr": 46.51602931792958,
+        "overshoot_fraction": 0.0013427734375,
+        "objective": 8.17220918034516,
+        "seconds": 1.507958750007674
+      },
+      "box": {
+        "mse": 2.0169626616618497e-05,
+        "psnr": 46.95302141442325,
+        "overshoot_fraction": 0.0,
+        "objective": 8.177101012605336,
+        "seconds": 1.5026617080002325
+      },
+      "cp": {
+        "mse": 2.399688185305584e-05,
+        "psnr": 46.19845186704626,
+        "overshoot_fraction": 0.00140380859375,
+        "objective": 8.315490766907567,
+        "seconds": 1.22536116700212
+      },
+      "postclip": {
+        "mse": 2.179521934162538e-05,
+        "psnr": 46.616387559934765,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-1-p03-s101",
+    "source": "camera",
+    "corner": 1,
+    "crop": [
+      0,
+      384,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 2.221457127144702e-05,
+        "psnr": 46.53362063977983,
+        "overshoot_fraction": 0.0015869140625,
+        "objective": 248.2117402567038,
+        "seconds": 1.4932850000041071
+      },
+      "box": {
+        "mse": 2.079138786448648e-05,
+        "psnr": 46.82116519722375,
+        "overshoot_fraction": 0.0,
+        "objective": 248.21712054310288,
+        "seconds": 1.4980311660037842
+      },
+      "cp": {
+        "mse": 2.3704183417685193e-05,
+        "psnr": 46.25175001041151,
+        "overshoot_fraction": 0.0015869140625,
+        "objective": 248.38220969995308,
+        "seconds": 1.2262825420039007
+      },
+      "postclip": {
+        "mse": 2.178216708158626e-05,
+        "psnr": 46.61898914995479,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-1-p03-s202",
+    "source": "camera",
+    "corner": 1,
+    "crop": [
+      0,
+      384,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 2.251325053615627e-05,
+        "psnr": 46.475617956259214,
+        "overshoot_fraction": 0.00140380859375,
+        "objective": 261.331933933947,
+        "seconds": 1.4985669589950703
+      },
+      "box": {
+        "mse": 2.02872145531907e-05,
+        "psnr": 46.92777577768116,
+        "overshoot_fraction": 0.0,
+        "objective": 261.3370435686604,
+        "seconds": 1.5042989170033252
+      },
+      "cp": {
+        "mse": 2.408419881516399e-05,
+        "psnr": 46.182677963472905,
+        "overshoot_fraction": 0.00140380859375,
+        "objective": 261.4765833540473,
+        "seconds": 1.2262742919992888
+      },
+      "postclip": {
+        "mse": 2.1987409347216024e-05,
+        "psnr": 46.578259381011684,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-1-p10-s101",
+    "source": "camera",
+    "corner": 1,
+    "crop": [
+      0,
+      384,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 2.257884692881246e-05,
+        "psnr": 46.46298240676802,
+        "overshoot_fraction": 0.0015869140625,
+        "objective": 821.1235336362731,
+        "seconds": 1.4970246250013588
+      },
+      "box": {
+        "mse": 2.110231621532928e-05,
+        "psnr": 46.75669873407098,
+        "overshoot_fraction": 0.0,
+        "objective": 821.1281141916324,
+        "seconds": 1.5008143750019372
+      },
+      "cp": {
+        "mse": 2.437092572240238e-05,
+        "psnr": 46.13127973954569,
+        "overshoot_fraction": 0.0015869140625,
+        "objective": 821.3077439565226,
+        "seconds": 1.2359313750057481
+      },
+      "postclip": {
+        "mse": 2.214278114489005e-05,
+        "psnr": 46.54767832417389,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-1-p10-s202",
+    "source": "camera",
+    "corner": 1,
+    "crop": [
+      0,
+      384,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 2.3102149317564484e-05,
+        "psnr": 46.36347613469958,
+        "overshoot_fraction": 0.00140380859375,
+        "objective": 852.5142963601456,
+        "seconds": 1.4999366660049418
+      },
+      "box": {
+        "mse": 2.075059293161736e-05,
+        "psnr": 46.82969489156683,
+        "overshoot_fraction": 0.0,
+        "objective": 852.5213473936302,
+        "seconds": 1.4968862499954412
+      },
+      "cp": {
+        "mse": 2.4545943219802325e-05,
+        "psnr": 46.100202747360484,
+        "overshoot_fraction": 0.00140380859375,
+        "objective": 852.6901556495245,
+        "seconds": 1.2284884170076111
+      },
+      "postclip": {
+        "mse": 2.254201152405711e-05,
+        "psnr": 46.47007332530386,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-2-p00-s101",
+    "source": "camera",
+    "corner": 2,
+    "crop": [
+      384,
+      0,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 7.05380831934871e-05,
+        "psnr": 41.51576346055005,
+        "overshoot_fraction": 0.0,
+        "objective": 13.23012145361182,
+        "seconds": 1.5095235829940066
+      },
+      "box": {
+        "mse": 7.053785425949403e-05,
+        "psnr": 41.51577755576312,
+        "overshoot_fraction": 0.0,
+        "objective": 13.230122473828839,
+        "seconds": 1.5062197919905884
+      },
+      "cp": {
+        "mse": 6.943299015479309e-05,
+        "psnr": 41.58434131304533,
+        "overshoot_fraction": 0.0,
+        "objective": 13.269429423364093,
+        "seconds": 1.2505922080017626
+      },
+      "postclip": {
+        "mse": 7.05380831934871e-05,
+        "psnr": 41.51576346055005,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-2-p00-s202",
+    "source": "camera",
+    "corner": 2,
+    "crop": [
+      384,
+      0,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 7.343476600072681e-05,
+        "psnr": 41.34098284666389,
+        "overshoot_fraction": 6.103515625e-05,
+        "objective": 13.262700726560112,
+        "seconds": 1.4924665829894366
+      },
+      "box": {
+        "mse": 7.34308782209417e-05,
+        "psnr": 41.34121277672233,
+        "overshoot_fraction": 0.0,
+        "objective": 13.26276537422046,
+        "seconds": 1.5027874169900315
+      },
+      "cp": {
+        "mse": 7.068364699246404e-05,
+        "psnr": 41.506810507351474,
+        "overshoot_fraction": 6.103515625e-05,
+        "objective": 13.299420735854076,
+        "seconds": 1.2306435000064084
+      },
+      "postclip": {
+        "mse": 7.343137197065424e-05,
+        "psnr": 41.34118357483072,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-2-p03-s101",
+    "source": "camera",
+    "corner": 2,
+    "crop": [
+      384,
+      0,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 7.08262946605808e-05,
+        "psnr": 41.49805478102164,
+        "overshoot_fraction": 0.0,
+        "objective": 249.9148670929412,
+        "seconds": 1.4969318340008613
+      },
+      "box": {
+        "mse": 7.08257984354983e-05,
+        "psnr": 41.49808520878453,
+        "overshoot_fraction": 0.0,
+        "objective": 249.91486185043271,
+        "seconds": 1.4984734580066288
+      },
+      "cp": {
+        "mse": 6.98897996725388e-05,
+        "psnr": 41.55586204357134,
+        "overshoot_fraction": 0.0,
+        "objective": 249.95547821409187,
+        "seconds": 1.2357909170095809
+      },
+      "postclip": {
+        "mse": 7.08262946605808e-05,
+        "psnr": 41.49805478102164,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-2-p03-s202",
+    "source": "camera",
+    "corner": 2,
+    "crop": [
+      384,
+      0,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 7.308866447171378e-05,
+        "psnr": 41.36149973782524,
+        "overshoot_fraction": 6.103515625e-05,
+        "objective": 264.8069223344992,
+        "seconds": 1.4992203330039047
+      },
+      "box": {
+        "mse": 7.308255676218828e-05,
+        "psnr": 41.36186267445848,
+        "overshoot_fraction": 0.0,
+        "objective": 264.80708097140393,
+        "seconds": 1.4928667079948355
+      },
+      "cp": {
+        "mse": 7.03914796226043e-05,
+        "psnr": 41.5247990586965,
+        "overshoot_fraction": 6.103515625e-05,
+        "objective": 264.84578691849714,
+        "seconds": 1.230774832991301
+      },
+      "postclip": {
+        "mse": 7.308335992306962e-05,
+        "psnr": 41.36181494673279,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-2-p10-s101",
+    "source": "camera",
+    "corner": 2,
+    "crop": [
+      384,
+      0,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 7.139246171952254e-05,
+        "psnr": 41.46347642655887,
+        "overshoot_fraction": 0.0,
+        "objective": 833.5893879665242,
+        "seconds": 1.5024867089960026
+      },
+      "box": {
+        "mse": 7.139233905162408e-05,
+        "psnr": 41.46348388869646,
+        "overshoot_fraction": 0.0,
+        "objective": 833.5893874187122,
+        "seconds": 1.4816407499893103
+      },
+      "cp": {
+        "mse": 7.046967589988457e-05,
+        "psnr": 41.51997725880558,
+        "overshoot_fraction": 0.0,
+        "objective": 833.6330452301529,
+        "seconds": 1.215799708996201
+      },
+      "postclip": {
+        "mse": 7.139246171952254e-05,
+        "psnr": 41.46347642655887,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-2-p10-s202",
+    "source": "camera",
+    "corner": 2,
+    "crop": [
+      384,
+      0,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 7.757284241772235e-05,
+        "psnr": 41.10290294881513,
+        "overshoot_fraction": 6.103515625e-05,
+        "objective": 840.4869981243196,
+        "seconds": 1.4902076250000391
+      },
+      "box": {
+        "mse": 7.754548200970712e-05,
+        "psnr": 41.104435001767705,
+        "overshoot_fraction": 0.0,
+        "objective": 840.4885468822554,
+        "seconds": 1.4881829169898992
+      },
+      "cp": {
+        "mse": 7.411135151321835e-05,
+        "psnr": 41.30115266757778,
+        "overshoot_fraction": 6.103515625e-05,
+        "objective": 840.5279483452705,
+        "seconds": 1.2281750410038512
+      },
+      "postclip": {
+        "mse": 7.754707524935237e-05,
+        "psnr": 41.104345773090515,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-3-p00-s101",
+    "source": "camera",
+    "corner": 3,
+    "crop": [
+      384,
+      384,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.003454467460929744,
+        "psnr": 24.616188937617384,
+        "overshoot_fraction": 0.0,
+        "objective": 31.056755725210714,
+        "seconds": 1.499009750012192
+      },
+      "box": {
+        "mse": 0.0034543357480525607,
+        "psnr": 24.616354529758407,
+        "overshoot_fraction": 0.0,
+        "objective": 31.056547567089723,
+        "seconds": 1.5008680830069352
+      },
+      "cp": {
+        "mse": 0.00347421051453018,
+        "psnr": 24.591438696745065,
+        "overshoot_fraction": 0.0,
+        "objective": 31.158754825909707,
+        "seconds": 1.2207963339897105
+      },
+      "postclip": {
+        "mse": 0.003454467460929744,
+        "psnr": 24.616188937617384,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-3-p00-s202",
+    "source": "camera",
+    "corner": 3,
+    "crop": [
+      384,
+      384,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.003468471927888561,
+        "psnr": 24.598618161168577,
+        "overshoot_fraction": 0.0,
+        "objective": 30.981141400775044,
+        "seconds": 1.5096915000031004
+      },
+      "box": {
+        "mse": 0.003468380577645146,
+        "psnr": 24.598732544187698,
+        "overshoot_fraction": 0.0,
+        "objective": 30.98075700949724,
+        "seconds": 1.5032572909985902
+      },
+      "cp": {
+        "mse": 0.003488681949551382,
+        "psnr": 24.57338621796058,
+        "overshoot_fraction": 0.0,
+        "objective": 31.083382815409962,
+        "seconds": 1.2275917079969076
+      },
+      "postclip": {
+        "mse": 0.003468471927888561,
+        "psnr": 24.598618161168577,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-3-p03-s101",
+    "source": "camera",
+    "corner": 3,
+    "crop": [
+      384,
+      384,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.0034746621385242883,
+        "psnr": 24.590874179826695,
+        "overshoot_fraction": 0.0,
+        "objective": 270.36384491653814,
+        "seconds": 1.5037843749887543
+      },
+      "box": {
+        "mse": 0.0034744481613188626,
+        "psnr": 24.59114163599184,
+        "overshoot_fraction": 0.0,
+        "objective": 270.36360960401134,
+        "seconds": 1.5079086670011748
+      },
+      "cp": {
+        "mse": 0.0034940640734062002,
+        "psnr": 24.566691352799317,
+        "overshoot_fraction": 0.0,
+        "objective": 270.46723416410543,
+        "seconds": 1.229452957995818
+      },
+      "postclip": {
+        "mse": 0.0034746621385242883,
+        "psnr": 24.590874179826695,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-3-p03-s202",
+    "source": "camera",
+    "corner": 3,
+    "crop": [
+      384,
+      384,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.0034839587392587797,
+        "psnr": 24.57926997010626,
+        "overshoot_fraction": 0.0,
+        "objective": 282.436374461068,
+        "seconds": 1.4937358750030398
+      },
+      "box": {
+        "mse": 0.0034839562027859927,
+        "psnr": 24.579273131959248,
+        "overshoot_fraction": 0.0,
+        "objective": 282.43601871648025,
+        "seconds": 1.4989826250093756
+      },
+      "cp": {
+        "mse": 0.003506721650039313,
+        "psnr": 24.550987053616005,
+        "overshoot_fraction": 0.0,
+        "objective": 282.5430536307798,
+        "seconds": 1.226929291995475
+      },
+      "postclip": {
+        "mse": 0.0034839587392587797,
+        "psnr": 24.57926997010626,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-3-p10-s101",
+    "source": "camera",
+    "corner": 3,
+    "crop": [
+      384,
+      384,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.003507508222026755,
+        "psnr": 24.550013022592132,
+        "overshoot_fraction": 0.0,
+        "objective": 848.4357591831987,
+        "seconds": 1.4938001250120578
+      },
+      "box": {
+        "mse": 0.0035073964348832,
+        "psnr": 24.550151437986134,
+        "overshoot_fraction": 0.0,
+        "objective": 848.4355006333404,
+        "seconds": 1.4954300410026917
+      },
+      "cp": {
+        "mse": 0.0035288132182712,
+        "psnr": 24.523713284410835,
+        "overshoot_fraction": 0.0,
+        "objective": 848.5467019344013,
+        "seconds": 1.22615395799221
+      },
+      "postclip": {
+        "mse": 0.003507508222026755,
+        "psnr": 24.550013022592132,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "camera-3-p10-s202",
+    "source": "camera",
+    "corner": 3,
+    "crop": [
+      384,
+      384,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.0035165944935355744,
+        "psnr": 24.538777082748293,
+        "overshoot_fraction": 0.0,
+        "objective": 871.2676852260961,
+        "seconds": 1.5057414999901084
+      },
+      "box": {
+        "mse": 0.003516553142544006,
+        "psnr": 24.53882815094248,
+        "overshoot_fraction": 0.0,
+        "objective": 871.2675165406184,
+        "seconds": 1.4954341249977006
+      },
+      "cp": {
+        "mse": 0.0035321653201066646,
+        "psnr": 24.519589778210175,
+        "overshoot_fraction": 0.0,
+        "objective": 871.3780736609109,
+        "seconds": 1.227425624994794
+      },
+      "postclip": {
+        "mse": 0.0035165944935355744,
+        "psnr": 24.538777082748293,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-0-p00-s101",
+    "source": "chelsea",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.0004526097596801989,
+        "psnr": 33.442760855347224,
+        "overshoot_fraction": 0.0,
+        "objective": 24.69517632898003,
+        "seconds": 1.496124792000046
+      },
+      "box": {
+        "mse": 0.00045260916857176834,
+        "psnr": 33.442766527237666,
+        "overshoot_fraction": 0.0,
+        "objective": 24.694693116855593,
+        "seconds": 1.4992487090057693
+      },
+      "cp": {
+        "mse": 0.00046576863403553905,
+        "psnr": 33.31829761237031,
+        "overshoot_fraction": 0.0,
+        "objective": 24.798966538715888,
+        "seconds": 1.2264031669910764
+      },
+      "postclip": {
+        "mse": 0.0004526097596801989,
+        "psnr": 33.442760855347224,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-0-p00-s202",
+    "source": "chelsea",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.00045082769393596717,
+        "psnr": 33.45989413490724,
+        "overshoot_fraction": 0.0,
+        "objective": 24.829965899480698,
+        "seconds": 1.5041118749941234
+      },
+      "box": {
+        "mse": 0.00045079490585316946,
+        "psnr": 33.460210002842246,
+        "overshoot_fraction": 0.0,
+        "objective": 24.829538057125845,
+        "seconds": 1.530570541988709
+      },
+      "cp": {
+        "mse": 0.00046583553059978574,
+        "psnr": 33.31767389663645,
+        "overshoot_fraction": 0.0,
+        "objective": 24.939466059481763,
+        "seconds": 1.225301958998898
+      },
+      "postclip": {
+        "mse": 0.00045082769393596717,
+        "psnr": 33.45989413490724,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-0-p03-s101",
+    "source": "chelsea",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.00045795955382436665,
+        "psnr": 33.39172876420908,
+        "overshoot_fraction": 0.0,
+        "objective": 262.6259097804395,
+        "seconds": 1.4972326659917599
+      },
+      "box": {
+        "mse": 0.0004579284645019816,
+        "psnr": 33.39202360202534,
+        "overshoot_fraction": 0.0,
+        "objective": 262.62543536987533,
+        "seconds": 1.5076753749890486
+      },
+      "cp": {
+        "mse": 0.00047057983146359936,
+        "psnr": 33.27366690147177,
+        "overshoot_fraction": 0.0,
+        "objective": 262.72799145259813,
+        "seconds": 1.2196439999970607
+      },
+      "postclip": {
+        "mse": 0.00045795955382436665,
+        "psnr": 33.39172876420908,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-0-p03-s202",
+    "source": "chelsea",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.0004566201223783824,
+        "psnr": 33.40444953894108,
+        "overshoot_fraction": 0.0,
+        "objective": 276.13667103258445,
+        "seconds": 1.4948916669964092
+      },
+      "box": {
+        "mse": 0.0004565989510366583,
+        "psnr": 33.40465090567015,
+        "overshoot_fraction": 0.0,
+        "objective": 276.1362208443626,
+        "seconds": 1.496994540997548
+      },
+      "cp": {
+        "mse": 0.0004707794134727777,
+        "psnr": 33.27182536505433,
+        "overshoot_fraction": 0.0,
+        "objective": 276.249427892688,
+        "seconds": 1.2293832919967826
+      },
+      "postclip": {
+        "mse": 0.0004566201223783824,
+        "psnr": 33.40444953894108,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-0-p10-s101",
+    "source": "chelsea",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.0004684449387871856,
+        "psnr": 33.29341448930304,
+        "overshoot_fraction": 0.0,
+        "objective": 838.5628633807165,
+        "seconds": 1.4954975419968832
+      },
+      "box": {
+        "mse": 0.00046839812078797725,
+        "psnr": 33.293848559844925,
+        "overshoot_fraction": 0.0,
+        "objective": 838.5624799029287,
+        "seconds": 1.499162875014008
+      },
+      "cp": {
+        "mse": 0.00048172740270307677,
+        "psnr": 33.17198648466044,
+        "overshoot_fraction": 0.0,
+        "objective": 838.668849936659,
+        "seconds": 1.2283120000065537
+      },
+      "postclip": {
+        "mse": 0.0004684449387871856,
+        "psnr": 33.29341448930304,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-0-p10-s202",
+    "source": "chelsea",
+    "corner": 0,
+    "crop": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.0004695600540286061,
+        "psnr": 33.283088560808196,
+        "overshoot_fraction": 0.0,
+        "objective": 861.8032994665239,
+        "seconds": 1.4980289999948582
+      },
+      "box": {
+        "mse": 0.0004695486145253463,
+        "psnr": 33.283194365669935,
+        "overshoot_fraction": 0.0,
+        "objective": 861.8029898867153,
+        "seconds": 1.503800874997978
+      },
+      "cp": {
+        "mse": 0.00047914210552632466,
+        "psnr": 33.19535663009002,
+        "overshoot_fraction": 0.0,
+        "objective": 861.9231820002025,
+        "seconds": 1.2360334169934504
+      },
+      "postclip": {
+        "mse": 0.0004695600540286061,
+        "psnr": 33.283088560808196,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-1-p00-s101",
+    "source": "chelsea",
+    "corner": 1,
+    "crop": [
+      0,
+      323,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.00013159181909427997,
+        "psnr": 38.807711094504015,
+        "overshoot_fraction": 0.0,
+        "objective": 17.258130380422575,
+        "seconds": 1.505893167006434
+      },
+      "box": {
+        "mse": 0.0001315762634400267,
+        "psnr": 38.80822451047357,
+        "overshoot_fraction": 0.0,
+        "objective": 17.257895953751913,
+        "seconds": 1.5033799999946496
+      },
+      "cp": {
+        "mse": 0.00013385966888915495,
+        "psnr": 38.73350253587641,
+        "overshoot_fraction": 0.0,
+        "objective": 17.333600574985894,
+        "seconds": 1.2307016249978915
+      },
+      "postclip": {
+        "mse": 0.00013159181909427997,
+        "psnr": 38.807711094504015,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-1-p00-s202",
+    "source": "chelsea",
+    "corner": 1,
+    "crop": [
+      0,
+      323,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.00012931903763943868,
+        "psnr": 38.88337535961475,
+        "overshoot_fraction": 0.0,
+        "objective": 17.315256711424365,
+        "seconds": 1.4957540830073413
+      },
+      "box": {
+        "mse": 0.00012932295180680426,
+        "psnr": 38.88324391140776,
+        "overshoot_fraction": 0.0,
+        "objective": 17.3150053966967,
+        "seconds": 1.502259500004584
+      },
+      "cp": {
+        "mse": 0.00013284345665192447,
+        "psnr": 38.76659832371112,
+        "overshoot_fraction": 0.0,
+        "objective": 17.387398306637465,
+        "seconds": 1.2386661249911413
+      },
+      "postclip": {
+        "mse": 0.00012931903763943868,
+        "psnr": 38.88337535961475,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-1-p03-s101",
+    "source": "chelsea",
+    "corner": 1,
+    "crop": [
+      0,
+      323,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.00013237073127625958,
+        "psnr": 38.782080318933886,
+        "overshoot_fraction": 0.0,
+        "objective": 257.09990442934406,
+        "seconds": 1.5028635829949053
+      },
+      "box": {
+        "mse": 0.00013236819526112582,
+        "psnr": 38.78216352372686,
+        "overshoot_fraction": 0.0,
+        "objective": 257.0996433802536,
+        "seconds": 1.497658334003063
+      },
+      "cp": {
+        "mse": 0.0001351534689919926,
+        "psnr": 38.69172802760332,
+        "overshoot_fraction": 0.0,
+        "objective": 257.17472368598465,
+        "seconds": 1.2247522920079064
+      },
+      "postclip": {
+        "mse": 0.00013237073127625958,
+        "psnr": 38.782080318933886,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-1-p03-s202",
+    "source": "chelsea",
+    "corner": 1,
+    "crop": [
+      0,
+      323,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.0001300099535183301,
+        "psnr": 38.86023396980797,
+        "overshoot_fraction": 0.0,
+        "objective": 266.2171487635286,
+        "seconds": 1.4972679580096155
+      },
+      "box": {
+        "mse": 0.0001300064746787249,
+        "psnr": 38.86035018099159,
+        "overshoot_fraction": 0.0,
+        "objective": 266.2169096844627,
+        "seconds": 1.498622292012442
+      },
+      "cp": {
+        "mse": 0.00013317370830393744,
+        "psnr": 38.755815068892396,
+        "overshoot_fraction": 0.0,
+        "objective": 266.2909556294732,
+        "seconds": 1.2535082090034848
+      },
+      "postclip": {
+        "mse": 0.0001300099535183301,
+        "psnr": 38.86023396980797,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-1-p10-s101",
+    "source": "chelsea",
+    "corner": 1,
+    "crop": [
+      0,
+      323,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.000136141696606512,
+        "psnr": 38.660088414921454,
+        "overshoot_fraction": 0.0,
+        "objective": 846.2422175815587,
+        "seconds": 1.5290779579954688
+      },
+      "box": {
+        "mse": 0.00013614192187045795,
+        "psnr": 38.660081228966654,
+        "overshoot_fraction": 0.0,
+        "objective": 846.2420572215407,
+        "seconds": 1.5211653329897672
+      },
+      "cp": {
+        "mse": 0.00013704253665334717,
+        "psnr": 38.63144611189982,
+        "overshoot_fraction": 0.0,
+        "objective": 846.3205074622164,
+        "seconds": 1.2351886669930536
+      },
+      "postclip": {
+        "mse": 0.000136141696606512,
+        "psnr": 38.660088414921454,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-1-p10-s202",
+    "source": "chelsea",
+    "corner": 1,
+    "crop": [
+      0,
+      323,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.00013513715352551458,
+        "psnr": 38.692252331184676,
+        "overshoot_fraction": 0.0,
+        "objective": 852.4124507879836,
+        "seconds": 1.4881271250051213
+      },
+      "box": {
+        "mse": 0.00013513578102184026,
+        "psnr": 38.692296439987,
+        "overshoot_fraction": 0.0,
+        "objective": 852.4121813817848,
+        "seconds": 1.5038712910027243
+      },
+      "cp": {
+        "mse": 0.00013857172259522154,
+        "psnr": 38.583253842537566,
+        "overshoot_fraction": 0.0,
+        "objective": 852.5021293576704,
+        "seconds": 1.2231098330084933
+      },
+      "postclip": {
+        "mse": 0.00013513715352551458,
+        "psnr": 38.692252331184676,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-2-p00-s101",
+    "source": "chelsea",
+    "corner": 2,
+    "crop": [
+      172,
+      0,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.000321310470906359,
+        "psnr": 34.93075121374237,
+        "overshoot_fraction": 0.0,
+        "objective": 20.444730394082633,
+        "seconds": 1.4918301659927238
+      },
+      "box": {
+        "mse": 0.00032131052930442527,
+        "psnr": 34.93075042441373,
+        "overshoot_fraction": 0.0,
+        "objective": 20.444684327195887,
+        "seconds": 1.5024689579877304
+      },
+      "cp": {
+        "mse": 0.00032488081830888413,
+        "psnr": 34.88275929616932,
+        "overshoot_fraction": 0.0,
+        "objective": 20.52334432689694,
+        "seconds": 1.2292576659965562
+      },
+      "postclip": {
+        "mse": 0.000321310470906359,
+        "psnr": 34.93075121374237,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-2-p00-s202",
+    "source": "chelsea",
+    "corner": 2,
+    "crop": [
+      172,
+      0,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.0003272520926910035,
+        "psnr": 34.851175675694165,
+        "overshoot_fraction": 0.0,
+        "objective": 20.4608803154091,
+        "seconds": 1.4944994999968912
+      },
+      "box": {
+        "mse": 0.00032725130012313514,
+        "psnr": 34.85118619383221,
+        "overshoot_fraction": 0.0,
+        "objective": 20.460767034512823,
+        "seconds": 1.4949674169911304
+      },
+      "cp": {
+        "mse": 0.00033036413644119616,
+        "psnr": 34.810071047871,
+        "overshoot_fraction": 0.0,
+        "objective": 20.541358208438403,
+        "seconds": 1.2281524589925539
+      },
+      "postclip": {
+        "mse": 0.0003272520926910035,
+        "psnr": 34.851175675694165,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-2-p03-s101",
+    "source": "chelsea",
+    "corner": 2,
+    "crop": [
+      172,
+      0,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.00032363144806449567,
+        "psnr": 34.89949283545308,
+        "overshoot_fraction": 0.0,
+        "objective": 259.6904714810065,
+        "seconds": 1.5055129999964265
+      },
+      "box": {
+        "mse": 0.0003236272408369996,
+        "psnr": 34.89954929435327,
+        "overshoot_fraction": 0.0,
+        "objective": 259.6903545876705,
+        "seconds": 1.4959100830019452
+      },
+      "cp": {
+        "mse": 0.00032739595511968887,
+        "psnr": 34.84926690470964,
+        "overshoot_fraction": 0.0,
+        "objective": 259.76870659530994,
+        "seconds": 1.2283105829992564
+      },
+      "postclip": {
+        "mse": 0.00032363144806449567,
+        "psnr": 34.89949283545308,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-2-p03-s202",
+    "source": "chelsea",
+    "corner": 2,
+    "crop": [
+      172,
+      0,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.0003308284857515114,
+        "psnr": 34.80397102891945,
+        "overshoot_fraction": 0.0,
+        "objective": 273.20347712006605,
+        "seconds": 1.4943821250053588
+      },
+      "box": {
+        "mse": 0.0003308247042549381,
+        "psnr": 34.804020670729386,
+        "overshoot_fraction": 0.0,
+        "objective": 273.2033612482369,
+        "seconds": 1.4974917919898871
+      },
+      "cp": {
+        "mse": 0.00033420948859376996,
+        "psnr": 34.7598122414515,
+        "overshoot_fraction": 0.0,
+        "objective": 273.2888204547031,
+        "seconds": 1.2275763340003323
+      },
+      "postclip": {
+        "mse": 0.0003308284857515114,
+        "psnr": 34.80397102891945,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-2-p10-s101",
+    "source": "chelsea",
+    "corner": 2,
+    "crop": [
+      172,
+      0,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 0.0003343271582368707,
+        "psnr": 34.758283431401786,
+        "overshoot_fraction": 0.0,
+        "objective": 836.3369367237992,
+        "seconds": 1.4909227910102345
+      },
+      "box": {
+        "mse": 0.0003343252628128505,
+        "psnr": 34.75830805322822,
+        "overshoot_fraction": 0.0,
+        "objective": 836.336840879944,
+        "seconds": 1.4941384999983711
+      },
+      "cp": {
+        "mse": 0.0003382871545092006,
+        "psnr": 34.70714492994426,
+        "overshoot_fraction": 0.0,
+        "objective": 836.4201312260066,
+        "seconds": 1.2241588750039227
+      },
+      "postclip": {
+        "mse": 0.0003343271582368707,
+        "psnr": 34.758283431401786,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-2-p10-s202",
+    "source": "chelsea",
+    "corner": 2,
+    "crop": [
+      172,
+      0,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 0.00034182414609638245,
+        "psnr": 34.66197262428531,
+        "overshoot_fraction": 0.0,
+        "objective": 855.2048818492667,
+        "seconds": 1.4955375830031699
+      },
+      "box": {
+        "mse": 0.00034183202476425616,
+        "psnr": 34.66187252537219,
+        "overshoot_fraction": 0.0,
+        "objective": 855.2048017096403,
+        "seconds": 1.510072917008074
+      },
+      "cp": {
+        "mse": 0.00034618424051292525,
+        "psnr": 34.60692706576335,
+        "overshoot_fraction": 0.0,
+        "objective": 855.3025428393196,
+        "seconds": 1.2367290000111097
+      },
+      "postclip": {
+        "mse": 0.00034182414609638245,
+        "psnr": 34.66197262428531,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-3-p00-s101",
+    "source": "chelsea",
+    "corner": 3,
+    "crop": [
+      172,
+      323,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 7.656505584532848e-05,
+        "psnr": 41.15969396375017,
+        "overshoot_fraction": 0.0,
+        "objective": 17.339790526827493,
+        "seconds": 1.4945555000012973
+      },
+      "box": {
+        "mse": 7.6539431119636e-05,
+        "psnr": 41.161147699991744,
+        "overshoot_fraction": 0.0,
+        "objective": 17.339421117899068,
+        "seconds": 1.492404250006075
+      },
+      "cp": {
+        "mse": 8.002305371372648e-05,
+        "psnr": 40.96784879778866,
+        "overshoot_fraction": 0.0,
+        "objective": 17.436806318611712,
+        "seconds": 1.2250577499944484
+      },
+      "postclip": {
+        "mse": 7.656505584532848e-05,
+        "psnr": 41.15969396375017,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-3-p00-s202",
+    "source": "chelsea",
+    "corner": 3,
+    "crop": [
+      172,
+      323,
+      128,
+      128
+    ],
+    "density": 0.0,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 7.505189262966956e-05,
+        "psnr": 41.246383514119465,
+        "overshoot_fraction": 0.0,
+        "objective": 17.419852179395846,
+        "seconds": 1.4922010419977596
+      },
+      "box": {
+        "mse": 7.502092679845859e-05,
+        "psnr": 41.248175749364265,
+        "overshoot_fraction": 0.0,
+        "objective": 17.419473895354436,
+        "seconds": 1.496427541002049
+      },
+      "cp": {
+        "mse": 7.985183499606337e-05,
+        "psnr": 40.97715099318762,
+        "overshoot_fraction": 0.0,
+        "objective": 17.517879221841866,
+        "seconds": 1.2278440419904655
+      },
+      "postclip": {
+        "mse": 7.505189262966956e-05,
+        "psnr": 41.246383514119465,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-3-p03-s101",
+    "source": "chelsea",
+    "corner": 3,
+    "crop": [
+      172,
+      323,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 7.725575425993845e-05,
+        "psnr": 41.12069163032345,
+        "overshoot_fraction": 0.0,
+        "objective": 258.3266207922052,
+        "seconds": 1.5022797499987064
+      },
+      "box": {
+        "mse": 7.722248312661952e-05,
+        "psnr": 41.12256237536495,
+        "overshoot_fraction": 0.0,
+        "objective": 258.3262629581203,
+        "seconds": 1.5131561669986695
+      },
+      "cp": {
+        "mse": 7.975885145354168e-05,
+        "psnr": 40.98221108595354,
+        "overshoot_fraction": 0.0,
+        "objective": 258.423691374004,
+        "seconds": 1.2323517500044545
+      },
+      "postclip": {
+        "mse": 7.725575425993845e-05,
+        "psnr": 41.12069163032345,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-3-p03-s202",
+    "source": "chelsea",
+    "corner": 3,
+    "crop": [
+      172,
+      323,
+      128,
+      128
+    ],
+    "density": 0.03,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 7.511511055545417e-05,
+        "psnr": 41.242726892176535,
+        "overshoot_fraction": 0.0,
+        "objective": 270.7947408089599,
+        "seconds": 1.511087958002463
+      },
+      "box": {
+        "mse": 7.50808412226103e-05,
+        "psnr": 41.244708700905015,
+        "overshoot_fraction": 0.0,
+        "objective": 270.79442549305315,
+        "seconds": 1.4932451250060694
+      },
+      "cp": {
+        "mse": 8.027834023993065e-05,
+        "psnr": 40.95401615159277,
+        "overshoot_fraction": 0.0,
+        "objective": 270.8916077569144,
+        "seconds": 1.2269737080059713
+      },
+      "postclip": {
+        "mse": 7.511511055545417e-05,
+        "psnr": 41.242726892176535,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-3-p10-s101",
+    "source": "chelsea",
+    "corner": 3,
+    "crop": [
+      172,
+      323,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 101,
+    "metrics": {
+      "free": {
+        "mse": 8.113532595465097e-05,
+        "psnr": 40.907900147555736,
+        "overshoot_fraction": 0.0,
+        "objective": 834.9818254272329,
+        "seconds": 1.496370458000456
+      },
+      "box": {
+        "mse": 8.109398991703568e-05,
+        "psnr": 40.910113312708056,
+        "overshoot_fraction": 0.0,
+        "objective": 834.981449678947,
+        "seconds": 1.5004984169936506
+      },
+      "cp": {
+        "mse": 8.549288106616065e-05,
+        "psnr": 40.6807004717127,
+        "overshoot_fraction": 0.0,
+        "objective": 835.0841764841397,
+        "seconds": 1.2365078330039978
+      },
+      "postclip": {
+        "mse": 8.113532595465097e-05,
+        "psnr": 40.907900147555736,
+        "overshoot_fraction": 0.0
+      }
+    }
+  },
+  {
+    "id": "chelsea-3-p10-s202",
+    "source": "chelsea",
+    "corner": 3,
+    "crop": [
+      172,
+      323,
+      128,
+      128
+    ],
+    "density": 0.1,
+    "seed": 202,
+    "metrics": {
+      "free": {
+        "mse": 8.120232001238318e-05,
+        "psnr": 40.904315624560866,
+        "overshoot_fraction": 0.0,
+        "objective": 860.5799473626432,
+        "seconds": 1.4965937920060242
+      },
+      "box": {
+        "mse": 8.116462491613449e-05,
+        "psnr": 40.906332140003336,
+        "overshoot_fraction": 0.0,
+        "objective": 860.5795923509016,
+        "seconds": 1.5219366249948507
+      },
+      "cp": {
+        "mse": 8.595458646756899e-05,
+        "psnr": 40.65730944754553,
+        "overshoot_fraction": 0.0,
+        "objective": 860.69734142804,
+        "seconds": 1.2330012499878649
+      },
+      "postclip": {
+        "mse": 8.120232001238318e-05,
+        "psnr": 40.904315624560866,
+        "overshoot_fraction": 0.0
+      }
+    }
+  }
+]

@@ -1,0 +1,190 @@
+{
+  "all": {
+    "cases": 48,
+    "mean_mse_postclip_minus_box": 1.8721145728292887e-07,
+    "box_wins": 41,
+    "box_losses": 7,
+    "ties": 0,
+    "mean_mse": {
+      "free": 0.0005743892998454357,
+      "postclip": 0.0005743292914531143,
+      "box": 0.0005741420799958314,
+      "cp": 0.000579552146617356
+    }
+  },
+  "by_source": {
+    "camera": {
+      "cases": 24,
+      "mean_mse_postclip_minus_box": 3.5906446681132346e-07,
+      "box_wins": 21,
+      "box_losses": 3,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.0008989414423867427,
+        "postclip": 0.0008988214256020998,
+        "box": 0.0008984623611352885,
+        "cp": 0.0009033893423468229
+      }
+    },
+    "chelsea": {
+      "cases": 24,
+      "mean_mse_postclip_minus_box": 1.5358447754534297e-08,
+      "box_wins": 20,
+      "box_losses": 4,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.0002498371573041287,
+        "postclip": 0.0002498371573041287,
+        "box": 0.0002498217988563742,
+        "cp": 0.0002557149508878891
+      }
+    }
+  },
+  "by_density": {
+    "0.0": {
+      "cases": 16,
+      "mean_mse_postclip_minus_box": 1.7784615556804935e-07,
+      "box_wins": 13,
+      "box_losses": 3,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.0005692899219929478,
+        "postclip": 0.0005692339918580612,
+        "box": 0.0005690561457024931,
+        "cp": 0.0005745962385271882
+      }
+    },
+    "0.03": {
+      "cases": 16,
+      "mean_mse_postclip_minus_box": 1.8993226749429108e-07,
+      "box_wins": 15,
+      "box_losses": 1,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.0005727043639694824,
+        "postclip": 0.0005726441420990171,
+        "box": 0.0005724542098315228,
+        "cp": 0.0005780371692538325
+      }
+    },
+    "0.1": {
+      "cases": 16,
+      "mean_mse_postclip_minus_box": 1.938559487864462e-07,
+      "box_wins": 13,
+      "box_losses": 3,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.000581173613573877,
+        "postclip": 0.0005811097404022645,
+        "box": 0.000580915884453478,
+        "cp": 0.0005860230320710474
+      }
+    }
+  },
+  "by_crop": {
+    "camera-0": {
+      "cases": 6,
+      "mean_mse_postclip_minus_box": -8.008391034879069e-10,
+      "box_wins": 3,
+      "box_losses": 3,
+      "ties": 0,
+      "mean_mse": {
+        "free": 1.622680068510248e-05,
+        "postclip": 1.622680068510248e-05,
+        "box": 1.622760152420597e-05,
+        "cp": 1.4577871555875626e-05
+      }
+    },
+    "camera-1": {
+      "cases": 6,
+      "mean_mse_postclip_minus_box": 1.3376498878242003e-06,
+      "box_wins": 6,
+      "box_losses": 0,
+      "ties": 0,
+      "mean_mse": {
+        "free": 2.2452953090625822e-05,
+        "postclip": 2.1978630243235355e-05,
+        "box": 2.0640980355411155e-05,
+        "cp": 2.4040219538008683e-05
+      }
+    },
+    "camera-2": {
+      "cases": 6,
+      "mean_mse_postclip_minus_box": 6.229962021954062e-10,
+      "box_wins": 6,
+      "box_losses": 0,
+      "ties": 0,
+      "mean_mse": {
+        "free": 7.280885207729223e-05,
+        "postclip": 7.280310778611112e-05,
+        "box": 7.280248478990893e-05,
+        "cp": 7.082982397591718e-05
+      }
+    },
+    "camera-3": {
+      "cases": 6,
+      "mean_mse_postclip_minus_box": 9.878582232238607e-08,
+      "box_wins": 6,
+      "box_losses": 0,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.0034842771636939504,
+        "postclip": 0.0034842771636939504,
+        "box": 0.0034841783778716278,
+        "cp": 0.00350410945431749
+      }
+    },
+    "chelsea-0": {
+      "cases": 6,
+      "mean_mse_postclip_minus_box": 2.3982892967591735e-08,
+      "box_wins": 6,
+      "box_losses": 0,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.00045933702043911783,
+        "postclip": 0.00045933702043911783,
+        "box": 0.0004593130375461502,
+        "cp": 0.0004723054863001839
+      }
+    },
+    "chelsea-1": {
+      "cases": 6,
+      "mean_mse_postclip_minus_box": 3.1339302258345833e-09,
+      "box_wins": 4,
+      "box_losses": 2,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.00013242839861005582,
+        "postclip": 0.00013242839861005582,
+        "box": 0.00013242526467982998,
+        "cp": 0.00013510742701426304
+      }
+    },
+    "chelsea-2": {
+      "cases": 6,
+      "mean_mse_postclip_minus_box": 4.5660833633713013e-10,
+      "box_wins": 4,
+      "box_losses": 2,
+      "ties": 0,
+      "mean_mse": {
+        "free": 0.0003298623002911038,
+        "postclip": 0.0003298623002911038,
+        "box": 0.0003298618436827674,
+        "cp": 0.00033355363224761087
+      }
+    },
+    "chelsea-3": {
+      "cases": 6,
+      "mean_mse_postclip_minus_box": 3.3860359488373745e-08,
+      "box_wins": 6,
+      "box_losses": 0,
+      "ties": 0,
+      "mean_mse": {
+        "free": 7.772090987623747e-05,
+        "postclip": 7.772090987623747e-05,
+        "box": 7.76870495167491e-05,
+        "cp": 8.189325798949863e-05
+      }
+    }
+  }
+}
